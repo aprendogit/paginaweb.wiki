@@ -1,0 +1,1 @@
+Como está creada en HTML no conlleva ningún requisito para su uso. El contenido se mostrará en un navegador web.
